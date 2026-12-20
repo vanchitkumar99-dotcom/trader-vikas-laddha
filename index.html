@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>King Of Nifty (Dr. Vikas Laddha) | Free Telegram Channel</title>
+
+  <!-- Google Font: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#060D0B',
+            card: '#0D1916',
+            borderDark: '#1A2E29',
+            emeraldBrand: '#10B981',
+            emeraldBright: '#34D399',
+            goldBrand: '#F59E0B',
+          },
+          animation: {
+            'pulse-slow': 'pulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'shimmer': 'shimmer 2.8s linear infinite',
+            'float': 'float 4s ease-in-out infinite',
+          },
+          keyframes: {
+            shimmer: {
+              '0%': { transform: 'translateX(-100%)' },
+              '100%': { transform: 'translateX(100%)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-4px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1971670680873161');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1971670680873161&ev=PageView&noscript=1"
+      alt="" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    body {
+      background-color: #050B09;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 80% 35%, rgba(245, 158, 11, 0.06) 0%, transparent 35%),
+        linear-gradient(180deg, #07110E 0%, #050B09 100%);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle emerald ring glow around avatar */
+    .avatar-glow {
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.18), 0 0 32px rgba(16, 185, 129, 0.32);
+    }
+
+    /* CTA button glow */
+    .cta-glow {
+      box-shadow: 0 10px 28px -6px rgba(16, 185, 129, 0.55), 0 0 0 1px rgba(52, 211, 153, 0.35) inset;
+    }
+    .cta-glow:hover {
+      box-shadow: 0 14px 36px -6px rgba(16, 185, 129, 0.7), 0 0 0 1px rgba(110, 231, 183, 0.55) inset;
+    }
+
+    /* Subtle glass card */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(16, 33, 28, 0.92), rgba(10, 21, 18, 0.95));
+      border: 1px solid rgba(52, 211, 153, 0.14);
+    }
+    .glass-card:hover {
+      border-color: rgba(52, 211, 153, 0.32);
+    }
+
+    /* Crisp dark scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #050B09; }
+    ::-webkit-scrollbar-thumb { background: #1A2E29; border-radius: 99px; }
+  </style>
+</head>
+<body class="min-h-screen text-slate-100 flex flex-col items-center justify-start px-3 py-5 sm:py-8">
+
+  <!-- Main Mobile-First App Container -->
+  <main class="w-full max-w-[440px] mx-auto flex flex-col items-center pb-24">
+
+    <!-- 1. Top Live Traders Badge -->
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 backdrop-blur-md mb-6 shadow-sm">
+      <span class="relative flex h-2.5 w-2.5">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+      </span>
+      <span class="text-[13px] font-semibold text-emerald-300 tracking-wide">
+        <span id="online-count">5,947</span> Traders Online Now
+      </span>
+    </div>
+
+    <!-- 2. Circular Profile Avatar with Glowing Emerald Ring -->
+    <!-- Tip: To use a real photo, replace the inner <div> below with:
+         <img src="YOUR_IMAGE_URL.jpg" alt="Dr. Vikas Laddha" class="w-full h-full object-cover" /> -->
+    <div class="relative mb-5 animate-float">
+      <div class="w-28 h-28 rounded-full p-1 bg-gradient-to-tr from-emerald-500 via-emerald-300 to-amber-400 avatar-glow">
+        <div class="w-full h-full rounded-full bg-gradient-to-b from-[#112620] to-[#08120F] flex flex-col items-center justify-center overflow-hidden border-2 border-[#08120F]">
+          <!-- Stylish Monogram Avatar -->
+          <span class="font-display font-extrabold text-3xl tracking-tight bg-gradient-to-br from-emerald-300 via-white to-amber-300 bg-clip-text text-transparent">
+            VL
+          </span>
+          <span class="text-[9px] uppercase tracking-[0.22em] text-emerald-400/90 font-semibold mt-0.5">
+            Nifty King
+          </span>
+        </div>
+      </div>
+      <!-- Verified Checkmark Badge -->
+      <div class="absolute bottom-1 right-1 w-7 h-7 rounded-full bg-emerald-500 border-2 border-[#060D0B] flex items-center justify-center shadow-lg" title="Verified Channel">
+        <svg class="w-3.5 h-3.5 text-[#04110D]" fill="none" stroke="currentColor" stroke-width="3.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- 3. Main Heading -->
+    <h1 class="font-display text-[23px] sm:text-[26px] font-extrabold text-center text-white leading-tight tracking-tight flex items-center justify-center gap-2 flex-wrap px-2">
+      <span>King Of Nifty (Dr. Vikas Laddha)</span>
+      <!-- Small Bar Chart Icon -->
+      <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-400">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+          <rect x="3" y="12" width="4" height="9" rx="1" />
+          <rect x="10" y="7" width="4" height="14" rx="1" />
+          <rect x="17" y="3" width="4" height="18" rx="1" />
+        </svg>
+      </span>
+    </h1>
+
+    <!-- 4. Subheading -->
+    <p class="mt-2.5 flex items-center justify-center gap-1.5 text-[14.5px] font-semibold text-amber-400 tracking-wide">
+      <svg class="w-4 h-4 text-amber-400 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94A5.01 5.01 0 0011 15.9V19H7v2h10v-2h-4v-3.1a5.01 5.01 0 003.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/>
+      </svg>
+      <span>India's No.1 Stock Market Channel</span>
+    </p>
+
+    <!-- 5. 5-Star Rating -->
+    <div class="mt-3 flex flex-col items-center gap-1">
+      <div class="flex items-center gap-1 text-amber-400" aria-label="5 out of 5 stars">
+        <svg class="w-5 h-5 fill-current drop-shadow" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+        <svg class="w-5 h-5 fill-current drop-shadow" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+        <svg class="w-5 h-5 fill-current drop-shadow" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+        <svg class="w-5 h-5 fill-current drop-shadow" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+        <svg class="w-5 h-5 fill-current drop-shadow" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+      </div>
+      <span class="text-xs font-medium text-slate-400">4.9/5 (2340 Reviews)</span>
+    </div>
+
+    <!-- 6. Primary Full-Width CTA Button -->
+    <a
+      href="https://t.me/+6k3ZFRQUvz01NGI1"
+      target="_blank"
+      rel="noopener noreferrer"
+      onclick="trackTelegramLead()"
+      class="group relative w-full mt-6 overflow-hidden rounded-2xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-500 px-6 py-4 text-center font-display text-[17px] font-bold text-white cta-glow transition-all duration-200 active:scale-[0.98] flex items-center justify-center gap-2.5"
+    >
+      <!-- Shimmer Sweep Effect -->
+      <span class="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent animate-shimmer"></span>
+      <!-- Telegram Plane Icon -->
+      <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+      </svg>
+      <span>Join Free Telegram Channel</span>
+      <span class="transition-transform duration-200 group-hover:translate-x-1">→</span>
+    </a>
+
+    <!-- 7. 3-Column Stats Cards Row -->
+    <section class="w-full grid grid-cols-3 gap-2.5 mt-5" aria-label="Channel Statistics">
+      <div class="glass-card rounded-2xl py-3.5 px-2 text-center transition-colors">
+        <div class="font-display text-[19px] font-extrabold text-emerald-400 leading-none">50K+</div>
+        <div class="text-[11.5px] font-medium text-slate-400 mt-1.5">Members</div>
+      </div>
+      <div class="glass-card rounded-2xl py-3.5 px-2 text-center transition-colors">
+        <div class="font-display text-[19px] font-extrabold text-amber-400 leading-none">5+</div>
+        <div class="text-[11.5px] font-medium text-slate-400 mt-1.5">Years</div>
+      </div>
+      <div class="glass-card rounded-2xl py-3.5 px-2 text-center transition-colors">
+        <div class="font-display text-[19px] font-extrabold text-emerald-400 leading-none">95%</div>
+        <div class="text-[11.5px] font-medium text-slate-400 mt-1.5">Accuracy</div>
+      </div>
+    </section>
+
+    <!-- 8. Highlight Section -->
+    <section class="w-full text-center mt-7 px-2">
+      <h2 class="font-display text-[20px] sm:text-[22px] font-extrabold text-white leading-snug">
+        Get <span class="text-emerald-400">FREE</span> Daily Calls<br />
+        for <span class="text-amber-300">NIFTY</span>, <span class="text-amber-300">BANKNIFTY</span> &amp; <span class="text-amber-300">SENSEX</span>
+      </h2>
+      <p class="text-[13px] text-slate-400 mt-2">
+        Join thousands of traders getting daily market analysis
+      </p>
+    </section>
+
+    <!-- 9. Amber/Gold Urgency Pill Banner -->
+    <div class="w-full mt-5 rounded-xl bg-amber-500/10 border border-amber-500/30 py-2.5 px-4 flex items-center justify-center gap-2 text-center">
+      <span class="text-base leading-none">🔥</span>
+      <span class="text-[13px] font-bold text-amber-300 tracking-wide">
+        Limited FREE Access Available
+      </span>
+    </div>
+
+    <!-- 10. 3 Clean Feature Cards -->
+    <section class="w-full flex flex-col gap-3 mt-4" aria-label="Channel Features">
+      <!-- Feature 1 -->
+      <div class="glass-card rounded-2xl px-4 py-3.5 flex items-center gap-3.5 transition-all hover:-translate-y-0.5">
+        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400 shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M14 7h7v7" />
+          </svg>
+        </div>
+        <span class="text-[14.5px] font-semibold text-slate-100">
+          Daily Nifty &amp; BankNifty Levels
+        </span>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="glass-card rounded-2xl px-4 py-3.5 flex items-center gap-3.5 transition-all hover:-translate-y-0.5">
+        <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/25 flex items-center justify-center text-amber-400 shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422A12.083 12.083 0 0112 21.5c-2.667 0-5.167-.8-7.242-2.167L12 14z" />
+          </svg>
+        </div>
+        <span class="text-[14.5px] font-semibold text-slate-100">
+          Educational Market Analysis
+        </span>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="glass-card rounded-2xl px-4 py-3.5 flex items-center gap-3.5 transition-all hover:-translate-y-0.5">
+        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400 shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </div>
+        <span class="text-[14.5px] font-semibold text-slate-100">
+          50,000+ Subscribers Community
+        </span>
+      </div>
+    </section>
+
+    <!-- 11. Educational Disclaimer Footer (Meta Ads Compliance Friendly) -->
+    <footer class="w-full mt-8 pt-5 border-t border-emerald-500/10 text-center px-2">
+      <p class="text-[11px] leading-relaxed text-slate-500">
+        <strong class="text-slate-400">Disclaimer:</strong> All information, levels, and market analysis shared in the Telegram channel are strictly for educational and informational purposes only. Trading in stocks, futures, and options involves market risk. We do not guarantee profits or assured returns. Please consult a SEBI-registered financial advisor before making any investment decisions.
+      </p>
+      <p class="text-[11px] text-slate-600 mt-2.5">
+        &copy; <span id="current-year"></span> King Of Nifty (Dr. Vikas Laddha). All rights reserved.
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- Sticky Bottom Mobile CTA Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-50 bg-[#050B09]/90 backdrop-blur-lg border-t border-emerald-500/20 px-4 py-3 flex justify-center">
+    <a
+      href="https://t.me/+6k3ZFRQUvz01NGI1"
+      target="_blank"
+      rel="noopener noreferrer"
+      onclick="trackTelegramLead()"
+      class="w-full max-w-[440px] rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-500 py-3 px-5 font-display text-[15px] font-bold text-white flex items-center justify-center gap-2 shadow-lg shadow-emerald-900/50 active:scale-[0.98] transition-transform"
+    >
+      <span>Join Free on Telegram Now</span>
+      <span>→</span>
+    </a>
+  </div>
+
+  <!-- Minimal JS for Lead Event & Dynamic Online Counter -->
+  <script>
+    // Set current year automatically
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Fire Meta Pixel 'Lead' event whenever a Join CTA button is clicked
+    function trackTelegramLead() {
+      try {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', {
+            content_name: 'King Of Nifty Telegram Join'
+          });
+        }
+      } catch (err) {
+        console.warn('Pixel tracking skipped:', err);
+      }
+    }
+
+    // Subtle live fluctuation for online traders badge
+    (function animateOnlineCount() {
+      const el = document.getElementById('online-count');
+      let count = 5947;
+      setInterval(() => {
+        const delta = Math.floor(Math.random() * 19) - 9; // -9 to +9
+        count = Math.max(5820, Math.min(6180, count + delta));
+        el.textContent = count.toLocaleString('en-IN');
+      }, 3200);
+    })();
+  </script>
+</body>
+</html>
